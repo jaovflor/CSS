@@ -1,0 +1,24 @@
+*{
+    background-color: rgb(255, 255, 255);
+}
+
+#titulo{
+    text-align: center;
+}
+
+#logo{
+    margin-left: 415px;
+}
+
+
+
+
+#texto{
+    text-align: left;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+#linha{
+    margin-left: -100px;
+}
